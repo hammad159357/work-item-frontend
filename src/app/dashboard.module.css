@@ -1,0 +1,124 @@
+.dashboard {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.userSection {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logoutBtn {
+    background: none;
+    border: 1px solid #cbd5e0;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.875rem;
+}
+
+.logoutBtn:hover {
+    background: #edf2f7;
+}
+
+.itemList {
+    display: grid;
+    gap: 1rem;
+}
+
+.itemCard {
+    background: white;
+    border: 1px solid #e2e8f0;
+    padding: 1.5rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: box-shadow 0.2s;
+    text-decoration: none;
+    color: inherit;
+}
+
+.itemCard:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.itemMain {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.itemTitle {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.itemMeta {
+    font-size: 0.875rem;
+    color: #718096;
+}
+
+.badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.status-DRAFT {
+    background: #E2E8F0;
+    color: #475569;
+}
+
+.status-OPEN {
+    background: #DBEAFE;
+    color: #1E40AF;
+}
+
+.status-IN_PROGRESS {
+    background: #FEF3C7;
+    color: #92400E;
+}
+
+.status-IN_REVIEW {
+    background: #E0E7FF;
+    color: #3730A3;
+}
+
+.status-DONE {
+    background: #D1FAE5;
+    color: #065F46;
+}
+
+.status-REWORK {
+    background: #FEE2E2;
+    color: #991B1B;
+}
+
+.blockedBadge {
+    background: #000;
+    color: #fff;
+    margin-left: 0.5rem;
+}
+
+.loading,
+.error {
+    text-align: center;
+    padding: 4rem;
+}
+
+.error {
+    color: #c53030;
+}
